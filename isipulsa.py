@@ -48,4 +48,4 @@ for url in urls:
 print(json.dumps(hasil, ensure_ascii=False, indent=4))
 with open("hasil.json", "w", encoding="utf-8") as f:
     json.dump(hasil, f, ensure_ascii=False, indent=4)
-print("Tersimpan: hasil.json")
+print("Tersimpan: paket.json")
