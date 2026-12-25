@@ -380,11 +380,11 @@ def cek_status():
     input("\nTekan Enter untuk kembali...")
 
 def reload_data():
-    # Cukup membaca ulang file paket.json, dan memberitahu
-    if os.path.exists(PAKET_FILE):
-        print("\033[92mFile paket.json ditemukan.\033[0m")
+    # Cukup membaca ulang file hasil.json, dan memberitahu
+    if os.path.exists(HASIL_FILE):
+        print("\033[92mFile hasil.json ditemukan.\033[0m")
     else:
-        print("\033[91mFile paket.json tidak ditemukan.\033[0m")
+        print("\033[91mFile hasil.json tidak ditemukan.\033[0m")
     if os.path.exists(COOKIE_FILE):
         print("\033[92mFile cookie-login.txt ditemukan.\033[0m")
     else:
@@ -395,8 +395,8 @@ def main():
     # Cek file penting di awal
     if not os.path.exists(COOKIE_FILE):
         print("\033[91mPeringatan: File cookie-login.txt tidak ditemukan. Harap upload ke direktori ini.\033[0m")
-    if not os.path.exists(PAKET_FILE):
-        print("\033[91mPeringatan: File paket.json tidak ditemukan. Harap upload ke direktori ini.\033[0m")
+    if not os.path.exists(HASIL_FILE):
+        print("\033[91mPeringatan: File hasil.json tidak ditemukan. Harap upload ke direktori ini.\033[0m")
     if not os.path.exists(COOKIE_FILE) or not os.path.exists(PAKET_FILE):
         input("Tekan Enter untuk melanjutkan...")
 
