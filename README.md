@@ -9,7 +9,7 @@ wget https://raw.githubusercontent.com/OneMartDor/xlterbaru/main/paket_final_fix
 ```
 
 ```
-pip install requests
+cd /storage/emulated/0/Download/myxlbaru
 ```
 # RUN BUAT HAPUS FILE SF
 ```
