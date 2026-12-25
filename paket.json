@@ -1,0 +1,100 @@
+{
+    "paket_kuota": {
+        "4368": {
+            "name": "XL Xtra Kuota Edukasi 15GB, 7Hr",
+            "operator": "224",
+            "voucher": "4368",
+            "price": "Rp 8.010",
+            "stok": "Tersedia",
+            "description": "XL Xtra Kuota Edukasi 15GB, 7Hr\nDengan detail :\nKuota 15GB khusus Edukasi\nMasa berlaku 7 hari\nNote :\n1. Kuota edukasi berlaku untuk aplikasi Ruang Guru, Skill Academy, Zenius, Sekolahmu, Udemy, Website Kemendikbud, dan Website Lembaga Pendidikan dan Universitas.\n2. Kuota bersifat extra, pembelian produk Xtra digital di nomer yang dituju harus aktif kuota utama atau seperti Xtra Combo VIP, Xtra Combo, Xtra Combo Lite / Xtra Combo Flex , HotRod Xtra dan HotRod Xtra Plus\n3. Kuota utama digunakan untuk membuka aplikasi, setelah masuk aplikasi maka penggunaan kuota beralih ke kuota extra digital"
+        },
+        "4365": {
+            "name": "XL Xtra Kuota Confrence 15GB, 7Hr",
+            "operator": "224",
+            "voucher": "4365",
+            "price": "Rp 10.482",
+            "stok": "Tersedia",
+            "description": "XL Xtra Kuota Confrence 15GB, 7Hr\nDengan detail :\nKuota 15GB khusus Confrence\nMasa berlaku 7 hari\nNote :\n1. Kuota confrence berlaku untuk aplikasi Zoom, Microsoft Teams, Google Hangout, Google Meet, Google Classroom.\n2. Kuota bersifat extra, pembelian produk Xtra digital di nomer yang dituju harus aktif kuota utama atau seperti Xtra Combo VIP, Xtra Combo, Xtra Combo Lite / Xtra Combo Flex , HotRod Xtra dan HotRod Xtra Plus\n3. Kuota utama digunakan untuk membuka aplikasi, setelah masuk aplikasi maka penggunaan kuota beralih ke kuota extra digital"
+        },
+        "10529": {
+            "name": "XL Ultra 5G+ 150GB, 28 Hari",
+            "operator": "736",
+            "voucher": "10529",
+            "price": "Rp 143.175",
+            "stok": "Tersedia",
+            "description": "XL Ultra 5G+ 150GB, 28 Hari\nDengan detail :\nKuota utama 150GB\nMasa berlaku 28 hari\nNote :\n1. Kuota utama hanya dapat digunakan di jaringan 5G\n2. Kuota utama berlaku akumulasi dengan syarat pengisian dengan benefit sama atau lebih tinggi, dan jika diisi dengan produk varian lebih kecil maka sisa kuota sebelumnya akan hangus\n3. Kuota utama juga bisa digunakan akses roaming di negara Malaysia, Singapura, Kamboja, Hong Kong, Macau, Taiwan, Bangladesh, Sri Lanka dan Nepal"
+        },
+        "10530": {
+            "name": "XL Ultra 5G+ 250GB, 28 Hari",
+            "operator": "736",
+            "voucher": "10530",
+            "price": "Rp 191.175",
+            "stok": "Tersedia",
+            "description": "XL Ultra 5G+ 250GB, 28 Hari\nDengan detail :\nKuota utama 250GB\nMasa berlaku 28 hari\nNote :\n1. Kuota utama hanya dapat digunakan di jaringan 5G\n2. Kuota utama berlaku akumulasi dengan syarat pengisian dengan benefit sama atau lebih tinggi, dan jika diisi dengan produk varian lebih kecil maka sisa kuota sebelumnya akan hangus\n3. Kuota utama juga bisa digunakan akses roaming di negara Malaysia, Singapura, Kamboja, Hong Kong, Macau, Taiwan, Bangladesh, Sri Lanka dan Nepal"
+        },
+        "10531": {
+            "name": "XL Ultra 5G+ 500GB, 28 Hari",
+            "operator": "736",
+            "voucher": "10531",
+            "price": "Rp 291.825",
+            "stok": "Tersedia",
+            "description": "XL Ultra 5G+ 500GB, 28 Hari\nDengan detail :\nKuota utama 500GB\nMasa berlaku 28 hari\nNote :\n1. Kuota utama hanya dapat digunakan di jaringan 5G\n2. Kuota utama berlaku akumulasi dengan syarat pengisian dengan benefit sama atau lebih tinggi, dan jika diisi dengan produk varian lebih kecil maka sisa kuota sebelumnya akan hangus\n3. Kuota utama juga bisa digunakan akses roaming di negara Malaysia, Singapura, Kamboja, Hong Kong, Macau, Taiwan, Bangladesh, Sri Lanka dan Nepal"
+        },
+        "10325": {
+            "name": "XL Data Flex Max 33GB, 14 Hari",
+            "operator": "724",
+            "voucher": "10325",
+            "price": "Rp 47.487",
+            "stok": "Tersedia",
+            "description": "XL Data Flex Max 33GB, 14 Hari\nDengan detail:\nKuota utama 33GB\nMasa Aktif 14 hari"
+        },
+        "10326": {
+            "name": "XL Data Flex Max 75GB, 14 Hari",
+            "operator": "724",
+            "voucher": "10326",
+            "price": "Rp 71.688",
+            "stok": "Tersedia",
+            "description": "XL Data Flex Max 75GB, 14 Hari\nDengan detail:\nKuota utama 75GB\nMasa Aktif 14 hari"
+        },
+        "10309": {
+            "name": "XL Data Flex Max 150GB, 28 Hari",
+            "operator": "724",
+            "voucher": "10309",
+            "price": "Rp 142.127",
+            "stok": "Tersedia",
+            "description": "XL Data Flex Max 150GB, 28 Hari\nDengan detail:\nKuota utama 150GB\nMasa aktif 28 hari"
+        },
+        "10544": {
+            "name": "XL Data 168GB, 28 Hari",
+            "operator": "724",
+            "voucher": "10544",
+            "price": "Rp 173.199",
+            "stok": "Tersedia",
+            "description": "XL Data 168GB, 28 Hari\nDengan detail:\nKuota utama 168GB\nMasa Aktif 28 hari"
+        },
+        "8889": {
+            "name": "Kuota 500MB - 1GB, 1 Hari",
+            "operator": "337",
+            "voucher": "8889",
+            "price": "Rp 2.934",
+            "stok": "Tersedia",
+            "description": "XL Bebas Puas 3K, 1 Hari\nDengan detail :\nKuota yang didapat berada pada rentang 500MB - 1GB (tergantung wilayah)\nTotal kuota utama + lokal yang didapat jika berada di daerah lokal :\nZona 1 : 500MB\nZona 2 : 700MB\nZona 3 : 800MB\nZona 4 : 1GB\nNote :\n1. Kuota berlaku akumulasi\n2. Terkait list daerah (zona) lokal dapat dicek melalui https://bit.ly/XL-Data-BebasPuas-Area\n3. Untuk bonus kuota dapat diklaim melalui aplikasi MyXL dengan benefit dapat berupa kuota utama, YouTube, TikTok, atau kuota malam dan hanya bisa diklaim salah satu"
+        },
+        "7476": {
+            "name": "Cek Kuota XL",
+            "operator": "546",
+            "voucher": "7476",
+            "price": "Rp 0",
+            "stok": "Tersedia",
+            "description": "Cek Kuota XL"
+        },
+        "4364": {
+            "name": "XL Xtra Kuota Confrence 2GB, 1Hr",
+            "operator": "224",
+            "voucher": "4364",
+            "price": "Rp 2.235",
+            "stok": "Tersedia",
+            "description": "XL Xtra Kuota Confrence 2GB, 1Hr\nDengan detail :\nKuota 2GB khusus Confrence\nMasa berlaku 1 hari\nNote :\n1. Kuota Confrence berlaku untuk aplikasi Zoom, Microsoft Teams, Google Hangout, Google Meet, Google Classroom.\n2. Kuota bersifat extra, pembelian produk Xtra digital di nomer yang dituju harus aktif kuota utama atau seperti Xtra Combo VIP, Xtra Combo, Xtra Combo Lite / Xtra Combo Flex , HotRod Xtra dan HotRod Xtra Plus\n3. Kuota utama digunakan untuk membuka aplikasi, setelah masuk aplikasi maka penggunaan kuota beralih ke kuota extra digital"
+        }
+    }
+}

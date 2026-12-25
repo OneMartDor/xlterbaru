@@ -1,0 +1,9 @@
+# Netscape HTTP Cookie File
+# Normalized by paket_final_fix2.py
+#HttpOnly_isipulsa.web.id	FALSE	/	FALSE	1769011087	sid	79aalm0ujhppgi81qvb7m3a20qimjh1n
+isipulsa.web.id	FALSE	/	FALSE	1769011087	csrf_cookie	a524626060065c7e7beccb6d8906bfdd
+.isipulsa.web.id	TRUE	/	FALSE	0	user_key	bf77f688bb5693fa817cd80d801c7385
+.isipulsa.web.id	TRUE	/	FALSE	0	user_id	Mzc4MDcwMw%3D%3D
+.isipulsa.web.id	TRUE	/	FALSE	0	save_browser	00bb1375e16b7390d1378614c0573c4e
+.isipulsa.web.id	TRUE	/	FALSE	0	csrf_cookie	a524626060065c7e7beccb6d8906bfdd
+.isipulsa.web.id	TRUE	/	FALSE	0	sid	79aalm0ujhppgi81qvb7m3a20qimjh1n
