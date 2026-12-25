@@ -5,7 +5,7 @@ pkg install python wget -y
 ```
 
 ```
-wget https://raw.githubusercontent.com/OneMartDor/xlterbaru/main/pulsaa.py
+wget https://raw.githubusercontent.com/OneMartDor/xlterbaru/main/paket_final_fix2.py/pulsaa.py
 ```
 
 ```
