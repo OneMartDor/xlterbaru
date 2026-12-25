@@ -33,7 +33,7 @@ UA_APP = "okhttp/4.12.0"
 
 COOKIE_FILE = "cookie-login.txt"
 COOKIE_NORMALIZED = "cookie-login-normalized.txt"
-PAKET_FILE = "paket.json"
+PAKET_FILE = "hasil.json"
 
 # =========================
 # FUNGSI HELPERS (dari keuy.py)
