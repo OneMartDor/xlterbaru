@@ -183,24 +183,24 @@ def print_menu():
     print("1. Lihat Daftar Paket")
     print("2. Beli Paket")
     print("3. Cek Status Transaksi")
-    print("4. Reload Data (muat ulang paket.json)")
+    print("4. Reload Data (muat ulang hasil.json)")
     print("5. Keluar")
 
 def lihat_paket():
     if not os.path.exists(PAKET_FILE):
-        input("\033[91mFile paket.json tidak ditemukan. Tekan Enter...\033[0m")
+        input("\033[91mFile hasil.json tidak ditemukan. Tekan Enter...\033[0m")
         return
     try:
         with open(PAKET_FILE, 'r') as f:
             paket = json.load(f).get("paket_kuota", {})
     except:
-        input("\033[91mGagal membaca paket.json. Tekan Enter...\033[0m")
+        input("\033[91mGagal membaca hasil.json. Tekan Enter...\033[0m")
         return
 
     print("\n\033[94mDaftar Paket Tersedia:\033[0m")
     print("-" * 40)
     # Tampilkan dalam format nomor urut
-    items = list(paket.items())
+    items = list(hasil.items())
     for idx, (k, v) in enumerate(items, start=1):
         print(f"\033[1m{idx}.\033[0m {v['name']}")
         print(f"   Harga: {v['price']} | Operator: {v['operator']} | Voucher: {v['voucher']}")
@@ -209,13 +209,13 @@ def lihat_paket():
 
 def beli_paket():
     if not os.path.exists(PAKET_FILE):
-        input("\033[91mFile paket.json tidak ditemukan. Tekan Enter...\033[0m")
+        input("\033[91mFile hasil.json tidak ditemukan. Tekan Enter...\033[0m")
         return
     try:
         with open(PAKET_FILE, 'r') as f:
             paket = json.load(f).get("paket_kuota", {})
     except:
-        input("\033[91mGagal membaca paket.json. Tekan Enter...\033[0m")
+        input("\033[91mGagal membaca hasil.json. Tekan Enter...\033[0m")
         return
 
     if not paket:
