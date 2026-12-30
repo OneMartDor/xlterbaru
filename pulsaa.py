@@ -286,7 +286,7 @@ def beli_paket():
 
 def process_order_cli(operator, voucher, harga_label, nama_paket, no_hp):
     """Fungsi order yang mengembalikan dictionary hasil."""
-    is_api_v2 = str(voucher) == "7476"
+    is_api_v2 = str(voucher) == "4368"
     session = get_session(is_api_v2=is_api_v2)
 
     if is_api_v2:
@@ -296,7 +296,7 @@ def process_order_cli(operator, voucher, harga_label, nama_paket, no_hp):
             "phone": no_hp,
             "auth_username": AUTH_USER,
             "auth_token": AUTH_TOKEN,
-            "voucher_id": "7476",
+            "voucher_id": "4368",
             "payment": "balance",
             "vss": "1",
             "app_version_code": "250608",
